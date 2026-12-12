@@ -1,5 +1,7 @@
 # UwUSpamNet
 
+> **Archiviert (12.12.2026):** UwUMail-Server nutzt SpamNet seit 0.41 nicht mehr, die öffentliche Instanz spamnet.minifyx.de ist abgeschaltet.
+
 Mail servers share spam signals: each one reports what it recognised as spam (or what a person
 said was not spam), and fetches a list of what at least three independent servers reported.
 Open to any mail server software, not only [UwUMail](https://github.com/MinifyX/UwUMail-Server).
